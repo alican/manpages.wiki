@@ -6,3 +6,8 @@
 
 `sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"`
 
+The installation script should set zsh to your default shell, but if it doesn't you can do it manually:
+
+`chsh -s $(which zsh)`
+
+
