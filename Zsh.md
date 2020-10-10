@@ -14,7 +14,7 @@ The installation script should set zsh to your default shell, but if it doesn't 
 
 This commands solves the `Insecure completion-dependent directories detected:` message on terminal startup.
 
-`chmod 755 /usr/local/share/zsh`
-`chmod 755 /usr/local/share/zsh/site-functions`
+`chmod 755 /usr/local/share/zsh
+ chmod 755 /usr/local/share/zsh/site-functions`
 
 
